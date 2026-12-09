@@ -807,5 +807,14 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll();});
 if(state.user.email&&state.user.id)enter();
 })();
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  window.sb = supabase.createClient(
+    "https://yiokxjpackbymhgtkhbh.supabase.co",
+    "sb_publishable_mKXODMwVmHBJ9mnP_IMUpg_nEEGAKZc"
+  );
+  console.log("Supabase готов:", !!window.sb);
+</script>
+
 </body>
 </html>
